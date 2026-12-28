@@ -95,6 +95,15 @@
       1080
     ]
   },
+  "assets/img/gallery/creators-summit-creator-house.jpg": {
+    "height": 810,
+    "width": 1080,
+    "widths": [
+      400,
+      800,
+      1080
+    ]
+  },
   "assets/img/gallery/elisabeth-rohm-jejune-black-turtleneck.jpg": {
     "height": 1350,
     "width": 1080,
@@ -1003,6 +1012,15 @@
   },
   "assets/img/work-celebrity.jpg": {
     "height": 1349,
+    "width": 1080,
+    "widths": [
+      400,
+      800,
+      1080
+    ]
+  },
+  "assets/img/work-creators-summit.jpg": {
+    "height": 1350,
     "width": 1080,
     "widths": [
       400,

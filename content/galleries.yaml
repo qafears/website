@@ -25,15 +25,11 @@ sets:
           - { src: "assets/img/gallery/sheen-magazine-printed-gown-seated.jpg", cap: "Sheen Magazine, a geometric-print gown with laced heels against the palms" }
           - { src: "assets/img/gallery/sheen-magazine-chartreuse-sequin-dress.jpg", cap: "Sheen Magazine, a chartreuse sequin keyhole dress in full sun" }
           - { src: "assets/img/gallery/sheen-magazine-printed-gown-mid-stride.jpg", cap: "Sheen Magazine, the printed gown caught mid-stride" }
-  - key: "commercial"
-    title: "Campaign & commercial"
+  - key: "live-event"
+    title: "Forbes x Walmart Creators Summit"
     shoots:
-      - slug: "walmart-fashion"
-        title: "Walmart Fashion"
+      - slug: "creators-summit"
+        title: "Forbes x Walmart Creators Summit"
         images:
-          - { src: "assets/img/work-popup-main-floor.jpg", cap: "Walmart Fashion Pop-Up, NYC, the main floor" }
-          - { src: "assets/img/gallery/spring-awakening-storefront.jpg", cap: "Spring Awakening, Walmart Fashion Statement Windows, Bentonville" }
-          - { src: "assets/img/gallery/spring-awakening-pink-sunglasses.jpg", cap: "Spring Awakening, painted panels behind denim" }
-          - { src: "assets/img/gallery/spring-awakening-violet-dress.jpg", cap: "Spring Awakening, violet and pink" }
-          - { src: "assets/img/gallery/spring-awakening-accessories.jpg", cap: "Spring Awakening, accessories on iridescent plinths" }
-          - { src: "assets/img/gallery/spring-awakening-denim-and-floral.jpg", cap: "Spring Awakening, embroidered chambray" }
+          - { src: "assets/img/work-creators-summit.jpg", cap: "Quentin Fears on a ladder, styling the fashion display" }
+          - { src: "assets/img/gallery/creators-summit-creator-house.jpg", cap: "The Walmart Creator House, a blue cottage facade on an outdoor deck" }

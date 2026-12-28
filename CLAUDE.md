@@ -458,8 +458,8 @@ Instagram tooling in `tools/` (stdlib-only except the authed one):
      caption).
    - **Photoshoot / styled images** → image(s) in `public/assets/img/gallery/`
      and `{ src, cap }` entries in `content/galleries.yaml`, inside the right
-     **shoot** of the right **category** (keys: `celebrity-women`, `celebrity-men`,
-     `editorial`, `menswear`, `commercial`). A genuinely new shoot gets its own
+     **shoot** of the right **category** (keys: `celebrity-women`, `editorial`,
+     `live-event`). A genuinely new shoot gets its own
      `{ slug, title, images }` entry in its category; never append unrelated images
      to an existing shoot. For a headline piece, a case in `content/work.yaml`.
    - **Hosting / on-camera** (Sheen Talk Live, panels, TV) → `content/speak.yaml`.

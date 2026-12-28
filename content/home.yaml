@@ -9,8 +9,8 @@ hero:
   role: "Fashion creative leader, visual strategist, speaker & host."
   philosophy: "I'm a corporate fashion leader with a stylist's eye. I've dressed celebrities, art directed editorials and styled campaigns. Today I lead visual merchandising and styling at Walmart. It's all one body of work, and this is the proof."
   buttons:
-    - label: "Start a project"
-      href: "contact"
+    - label: "See the work"
+      href: "work"
       external: false
       solid: true
     - label: "Book a talk"
