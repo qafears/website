@@ -52,7 +52,7 @@ const jsonLd = {
 
       <aside class="contact-aside reveal">
         <dl>
-          {contact.inquiries.map((q) => (
+          {contact.inquiries.filter((q) => q.asideBody).map((q) => (
             <Fragment><dt>{q.asideTitle}</dt><dd>{q.asideBody}</dd></Fragment>
           ))}
         </dl>

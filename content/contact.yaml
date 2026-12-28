@@ -25,5 +25,9 @@ inquiries:
     asideBody: "Selective individual clients and wardrobe direction."
     radioValue: "Personal styling"
     radioLabel: "Personal styling"
+  - asideTitle: "Leadership opportunity"
+    asideBody: ""
+    radioValue: "Leadership opportunity"
+    radioLabel: "Leadership opportunity"
 directLine: |
   Prefer to reach me directly? Email <a href="mailto:hello@quentinfears.com">hello@quentinfears.com</a>, or find me on <a href="https://www.instagram.com/mrqfears/" target="_blank" rel="noopener">Instagram</a>.

@@ -716,7 +716,7 @@ export default config({
         inquiries: fields.array(
           fields.object({
             asideTitle: fields.text({ label: 'Aside title' }),
-            asideBody: fields.text({ label: 'Aside body', multiline: true }),
+            asideBody: fields.text({ label: 'Aside body', description: 'Blank = a form choice only, not listed beside the form', multiline: true }),
             radioValue: fields.text({ label: 'Form value' }),
             radioLabel: fields.text({ label: 'Form label' }),
           }),
