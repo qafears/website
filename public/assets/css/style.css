@@ -240,8 +240,7 @@ button { font: inherit; cursor: pointer; }
 .ph--wide     { aspect-ratio: 16 / 10; }
 .ph--square   { aspect-ratio: 1 / 1; }
 .ph--tall     { aspect-ratio: 3 / 4; }
-.ph--hero     { aspect-ratio: 4 / 5; }
-@media (min-width: 760px) { .ph--hero { aspect-ratio: auto; height: 100%; min-height: 520px; } }
+.ph--hero     { aspect-ratio: 4 / 5; } /* always the full portrait: never stretch to the text height */
 
 /* ============================================================
    Hero
