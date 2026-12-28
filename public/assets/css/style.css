@@ -262,6 +262,7 @@ button { font: inherit; cursor: pointer; }
   color: var(--ink); line-height: 1.2; margin: 0 0 1.6rem;
 }
 .hero__philo { max-width: 40ch; color: var(--ink-soft); font-size: clamp(1.05rem, 1.5vw, 1.2rem); margin-bottom: 2.2rem; }
+.hero__philo:has(+ .hero__philo) { margin-bottom: 1rem; }
 
 /* ============================================================
    Proof strip

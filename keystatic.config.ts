@@ -225,7 +225,7 @@ export default config({
           {
             eyebrow: fields.text({ label: 'Eyebrow' }),
             role: fields.text({ label: 'Role line' }),
-            philosophy: fields.text({ label: 'Philosophy paragraph', multiline: true }),
+            philosophy: fields.text({ label: 'Intro (leave a blank line between paragraphs)', multiline: true }),
             buttons: fields.array(
               fields.object({
                 label: fields.text({ label: 'Label' }),
