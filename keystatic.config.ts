@@ -279,6 +279,8 @@ export default config({
                 title: fields.text({ label: 'Title' }),
                 body: fields.text({ label: 'Body', multiline: true }),
                 href: fields.text({ label: 'Link' }),
+                thumbSrc: imageUpload('Photo (optional)', '', 'Shown on top of the card. Blank = a text-only card.'),
+                thumbAlt: fields.text({ label: 'Photo alt text' }),
               }),
               { label: 'Cards', itemLabel: (p) => p.fields.title.value }
             ),
@@ -701,6 +703,19 @@ export default config({
             ),
           },
           { label: 'The arc (timeline)' }
+        ),
+        lead: fields.object(
+          {
+            heading: fields.text({ label: 'Heading' }),
+            items: fields.array(
+              fields.object({
+                title: fields.text({ label: 'Title' }),
+                body: fields.text({ label: 'Body', multiline: true }),
+              }),
+              { label: 'Principles', itemLabel: (p) => p.fields.title.value }
+            ),
+          },
+          { label: 'How I lead' }
         ),
         cta: cta(),
       },

@@ -7,7 +7,7 @@ seo:
 hero:
   eyebrow: "Style, read the way you intend"
   role: "Fashion creative leader, visual strategist, speaker & host."
-  philosophy: "I help brands and people use style to show the world not just who they are, but who they're becoming. I spent 15 years proving it look by look. Now I direct the vision."
+  philosophy: "I'm a corporate fashion leader with a stylist's eye. I've dressed celebrities, art directed editorials and styled campaigns. Today I lead visual merchandising and styling at Walmart. It's all one body of work, and this is the proof."
   buttons:
     - label: "Start a project"
       href: "contact"
@@ -57,8 +57,10 @@ selectedWork:
   intro: "I open every project with three questions. What's the story? Who is telling it? And what do the clothes do to them? A few examples."
   cards:
     - tag: "Enterprise"
-      title: "Making an everyday brand feel intentional"
-      body: "I turn business goals into a visual language across campaigns, store floors, and the teams who build them."
+      title: "Four brands, one book"
+      body: "Four Walmart fashion brands, one New York City pop-up, and one point of view."
+      thumbSrc: "assets/img/work-four-brands.jpg"
+      thumbAlt: "Quentin Fears styling a mannequin in a pink shirt and olive trousers in the window of Walmart's New York City pop-up"
       href: "work"
     - tag: "Point of view"
       title: "The office dress code, after it broke"

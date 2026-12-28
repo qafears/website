@@ -75,7 +75,26 @@ const jsonLd = {
           </div>
         ))}
       </div>
-      <p class="reveal" style="margin-top:2.5rem"><a class="btn" href={s.linkedin} target="_blank" rel="noopener">Connect on LinkedIn <span class="btn__arrow">&rarr;</span></a></p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- HOW I LEAD -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-bottom:0">
+        <h2>{about.lead.heading}</h2>
+      </div>
+      <div class="proof__grid">
+        {about.lead.items.map((l) => (
+          <div class="proof__item reveal">
+            <h3>{l.title}</h3>
+            <p>{l.body}</p>
+          </div>
+        ))}
+      </div>
+      <p class="reveal" style="margin-top:1.5rem"><a class="btn" href={s.linkedin} target="_blank" rel="noopener">Connect on LinkedIn <span class="btn__arrow">&rarr;</span></a></p>
     </div>
   </section>
 
