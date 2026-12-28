@@ -208,6 +208,12 @@ export default config({
         instagram: fields.url({ label: 'Instagram URL' }),
         instagramHandle: fields.text({ label: 'Instagram handle', description: 'e.g. @mrqfears' }),
         linkedin: fields.url({ label: 'LinkedIn URL' }),
+        resume: fields.file({
+          label: 'Resume (PDF)',
+          description: 'Opens from the footer and the About page. No file = no links.',
+          directory: 'public/assets/files',
+          publicPath: 'assets/files',
+        }),
         footerBlurb: fields.text({ label: 'Footer blurb', multiline: true }),
         tagline: fields.text({ label: 'Footer tagline' }),
         copyrightName: fields.text({ label: 'Copyright name' }),
@@ -716,7 +722,7 @@ export default config({
         inquiries: fields.array(
           fields.object({
             asideTitle: fields.text({ label: 'Aside title' }),
-            asideBody: fields.text({ label: 'Aside body', multiline: true }),
+            asideBody: fields.text({ label: 'Aside body', description: 'Blank = a form choice only, not listed beside the form', multiline: true }),
             radioValue: fields.text({ label: 'Form value' }),
             radioLabel: fields.text({ label: 'Form label' }),
           }),
