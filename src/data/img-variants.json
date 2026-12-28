@@ -1036,6 +1036,15 @@
       887
     ]
   },
+  "assets/img/work-popup-main-floor.jpg": {
+    "height": 1333,
+    "width": 1066,
+    "widths": [
+      400,
+      800,
+      1066
+    ]
+  },
   "assets/img/work-popup-shop.jpg": {
     "height": 1577,
     "width": 887,

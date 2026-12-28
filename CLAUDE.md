@@ -140,8 +140,8 @@ Three build shapes from one project (see the header comment in
   own NYC pop-up-shop video) may be shown and named at the owner's discretion. The owner has also approved republishing his Walmart BAARG (Black & African American Resource Group) newsletter interview
   (`/behind-the-seams`); treat further internal features as case-by-case owner calls. Credit shared work to the work or the team, not to Quentin alone ("styling brought X to life", not "I led"), and thank teams without listing every colleague. What
   stays out regardless: internal, unreleased, or confidential work, and any implied
-  official endorsement. When describing enterprise engagements in the abstract, still
-  prefer generic framing ("a Fortune 1 retailer"). Do not present him as an official
+  official endorsement. In body copy say "Walmart", not "a Fortune 1 retailer" (owner's
+  call). Do not present him as an official
   representative in metadata or structured data: machine-readable employer claims
   (`worksFor`, an employer name inside `<head>`) are out. `tools/seo_check.py` fails if
   a flagged company name appears in any page `<head>`, so keep such terms in body
