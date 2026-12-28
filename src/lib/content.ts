@@ -8,7 +8,9 @@ export const reader = createReader(process.cwd(), keystaticConfig);
 // Canonical origin, the single source of truth for absolute SEO URLs. Keep in
 // sync with tools/seo_check.py (BASE), robots.txt, and sitemap.xml.
 export const SITE_ORIGIN = 'https://quentinfears.com';
-export const OG_IMAGE = `${SITE_ORIGIN}/assets/img/og-cover.jpg`;
+export const OG_IMAGE = `${SITE_ORIGIN}/assets/img/og-portrait.jpg`;
+export const OG_IMAGE_ALT =
+  'Portrait of Quentin Fears beside his name and the words Fashion Creative Leader, Visual Strategist, Speaker, Host';
 
 // Google Analytics 4 measurement ID. This is the one deliberate exception to
 // the "no external scripts/CDN" rule: BaseLayout loads gtag.js from Google on

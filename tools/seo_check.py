@@ -44,7 +44,7 @@ REQUIRED_ASSETS = [
     "site.webmanifest",
     "robots.txt",
     "sitemap.xml",
-    "assets/img/og-cover.jpg",
+    "assets/img/og-portrait.jpg",
     "assets/img/icon-192.png",
     "assets/img/icon-512.png",
 ]

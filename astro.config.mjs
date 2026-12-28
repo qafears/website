@@ -51,6 +51,8 @@ export default defineConfig({
   integrations: buildingAdmin || enableAdmin ? await loadAdminIntegrations() : [],
   devToolbar: { enabled: false },
   vite: {
+    // Stamped into every page so main.js can tell a saved copy from the live build.
+    define: { __BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
     // Keystatic's admin UI imports lodash's CommonJS single-function modules as
     // default imports. Vite's dev server serves those unbundled, so the browser
     // sees no `default` export and the admin fails to hydrate into a blank page

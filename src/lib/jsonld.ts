@@ -1,4 +1,4 @@
-import { SITE_ORIGIN } from './content';
+import { SITE_ORIGIN, reader } from './content';
 
 // Structured-data helpers. JSON-LD is technical SEO, not editor content, so it
 // lives in code and stays keyed to the canonical origin (tools/seo_check.py
@@ -17,9 +17,20 @@ export function headSafe(text: string) {
   return text.replace(EMPLOYER_NAMES, '').trim();
 }
 
-/** The minimal Person node used on subpages. */
+const settings = await reader.singletons.settings.readOrThrow();
+
+/** The Person node every page carries: who he is, his job, and his profiles. */
 export function personMinimal(extra: Record<string, unknown> = {}) {
-  return { '@type': 'Person', '@id': PERSON_ID, name: 'Quentin Fears', url: `${O}/`, ...extra };
+  return {
+    '@type': 'Person',
+    '@id': PERSON_ID,
+    name: 'Quentin Fears',
+    url: `${O}/`,
+    jobTitle: ['Fashion Stylist', 'Corporate Fashion Leader'],
+    image: `${O}/assets/img/hero-portrait.jpg`,
+    sameAs: [settings.linkedin, settings.instagram],
+    ...extra,
+  };
 }
 
 export function breadcrumb(items: { name: string; item: string }[]) {

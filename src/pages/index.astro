@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Cta from '../components/Cta.astro';
 import Picture from '../components/Picture.astro';
 import { reader, SITE_ORIGIN, OG_IMAGE } from '../lib/content';
+import { personMinimal } from '../lib/jsonld';
 
 const home = await reader.singletons.home.readOrThrow();
 const s = await reader.singletons.settings.readOrThrow();
@@ -11,16 +12,9 @@ const O = SITE_ORIGIN;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
-    {
-      '@type': 'Person',
-      '@id': `${O}/#person`,
-      name: 'Quentin Fears',
-      url: `${O}/`,
-      jobTitle: 'Fashion Creative Leader & Visual Strategist',
+    personMinimal({
       description:
         'Fashion creative leader, visual strategist, speaker, and host who helps brands and people communicate who they are through style.',
-      image: OG_IMAGE,
-      sameAs: [s.instagram, s.linkedin],
       knowsAbout: [
         'Fashion styling',
         'Visual merchandising',
@@ -29,7 +23,7 @@ const jsonLd = {
         'Personal styling',
         'Public speaking',
       ],
-    },
+    }),
     {
       '@type': 'WebSite',
       '@id': `${O}/#website`,
