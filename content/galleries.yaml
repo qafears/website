@@ -28,10 +28,10 @@ sets:
   - key: "commercial"
     title: "Campaign & commercial"
     shoots:
-      - slug: "spring-awakening"
-        title: "Walmart Home Office, Cheer Building window display"
+      - slug: "walmart-fashion"
+        title: "Walmart Fashion"
         images:
-          - { src: "assets/img/gallery/spring-awakening-swim-and-stripes.jpg", cap: "Spring Awakening, swim and stripes" }
+          - { src: "assets/img/work-popup-main-floor.jpg", cap: "Walmart Fashion Pop-Up, NYC, the main floor" }
           - { src: "assets/img/gallery/spring-awakening-storefront.jpg", cap: "Spring Awakening, Walmart Fashion Statement Windows, Bentonville" }
           - { src: "assets/img/gallery/spring-awakening-pink-sunglasses.jpg", cap: "Spring Awakening, painted panels behind denim" }
           - { src: "assets/img/gallery/spring-awakening-violet-dress.jpg", cap: "Spring Awakening, violet and pink" }

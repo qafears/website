@@ -33,10 +33,10 @@ cases:
   - tag: "Enterprise · Visual strategy"
     title: "Making an everyday brand feel intentional"
     image:
-      src: "assets/img/gallery/spring-awakening-swim-and-stripes.jpg"
-      alt: "Spring Awakening display: a striped knit dress and kids' swim looks in front of a painted canvas"
-      tag: "Windows"
-      label: "Fashion Statement Windows: Spring Awakening"
+      src: "assets/img/work-popup-main-floor.jpg"
+      alt: "The main floor of Walmart's New York City pop-up: color-grouped racks, folded knits stacked on a wood table, and a styled mannequin"
+      tag: "Pop-up"
+      label: "Walmart Fashion Pop-Up, NYC: main floor"
     gallery: "commercial"
     meta:
       - dt: "The problem"
