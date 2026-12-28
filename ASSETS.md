@@ -56,7 +56,7 @@ direction — since the current site shows almost everyone except him in that ro
 | `assets/img/hero-portrait.jpg` | Home hero | **Filled** — current studio headshot (smile, glasses, striped knit, wood backdrop; IG 3432270796993228309). The single most important image. |
 | `assets/img/speak-still.jpg` | Home (speak teaser) | On-camera still from Sheen Talk Live / BNC / Hilfiger footage. |
 | `assets/img/work-four-brands.jpg` | Work — case 01 | **Filled**: Quentin styling the window at the September 2026 NYC pop-up, a 4:5 crop of `work-popup-shop.jpg`. |
-| `assets/img/work-enterprise.jpg` | Work — case 02 | A generic, non-confidential retail/campaign visual (no unreleased Walmart work). |
+| `assets/img/gallery/spring-awakening-swim-and-stripes.jpg` | Work — case 02 | **Filled**: shared with the Archives. Opens the `commercial` gallery, which holds the Bentonville windows. |
 | `assets/img/work-spring-windows.jpg` | Work — case 03 | **Filled** — the "Spring Awakening" Fashion Statement Window in Bentonville, cropped to one bay so it reads in the 4:5 case frame. The rest of the shoot is in `assets/img/gallery/spring-awakening-*.jpg` (Archives, Commercial). |
 | `assets/img/work-time.jpg` | Work — case 04 | The TIME feature screenshot or a related office-dressing image. |
 | `assets/img/work-editorial.jpg` | Work — case 05 | A strong Glitter/Ladygunn editorial spread he art-directed. |

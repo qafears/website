@@ -33,10 +33,10 @@ cases:
   - tag: "Enterprise · Visual strategy"
     title: "Making an everyday brand feel intentional"
     image:
-      src: "assets/img/work-enterprise.jpg"
-      alt: "Enterprise visual merchandising work"
-      tag: "Enterprise"
-      label: "National retail campaign: creative direction"
+      src: "assets/img/gallery/spring-awakening-swim-and-stripes.jpg"
+      alt: "Spring Awakening display: a striped knit dress and kids' swim looks in front of a painted canvas"
+      tag: "Windows"
+      label: "Fashion Statement Windows: Spring Awakening"
     gallery: "commercial"
     meta:
       - dt: "The problem"

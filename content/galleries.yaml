@@ -28,28 +28,12 @@ sets:
   - key: "commercial"
     title: "Campaign & commercial"
     shoots:
-      - slug: "swim-campaign"
-        title: "Speedo campaign"
+      - slug: "spring-awakening"
+        title: "Walmart Home Office, Cheer Building window display"
         images:
-          - { src: "assets/img/gallery/g-commercial-1.jpg", cap: "Speedo campaign, two swimmers in an empty competition pool" }
-          - { src: "assets/img/gallery/g-commercial-2.jpg", cap: "Speedo campaign, poolside in racing suits" }
-          - { src: "assets/img/gallery/g-commercial-3.jpg", cap: "Speedo campaign, mid-stroke from overhead" }
-          - { src: "assets/img/gallery/g-commercial-6.jpg", cap: "Speedo campaign, red and black racing suits in studio" }
-          - { src: "assets/img/gallery/g-commercial-7.jpg", cap: "Speedo campaign, kids jumping in wearing float vests" }
-      - slug: "print-commercial"
-        title: "Print & commercial"
-        images:
-          - { src: "assets/img/gallery/garcelle-beauvais-printed-ball-gown.jpg", cap: "Garcelle Beauvais in a printed ball gown with a bow shoulder" }
-      - slug: "evening-wear"
-        title: "Azazie campaign"
-        images:
-          - { src: "assets/img/gallery/g-commercial-4.jpg", cap: "Azazie campaign, navy sequin gowns on the terrace" }
-          - { src: "assets/img/gallery/azazie-bridal-lace-gown-in-the-azaleas.jpg", cap: "Azazie campaign, a lace bridal gown in front of blooming azaleas" }
-          - { src: "assets/img/gallery/azazie-dusty-blue-bridesmaid-gowns.jpg", cap: "Azazie campaign, dusty blue bridesmaid gowns in the garden" }
-          - { src: "assets/img/gallery/azazie-marigold-and-mauve-gowns.jpg", cap: "Azazie campaign, marigold and mauve chiffon at golden hour" }
-          - { src: "assets/img/gallery/azazie-halter-and-one-shoulder-chiffon-gowns.jpg", cap: "Azazie campaign, a dusty rose halter and a cream one-shoulder gown" }
-          - { src: "assets/img/gallery/azazie-blush-chiffon-flutter-sleeve-gown.jpg", cap: "Azazie campaign, a blush flutter-sleeve gown by a carved stone urn" }
-      - slug: "studio-lookbook"
-        title: "Studio lookbook"
-        images:
-          - { src: "assets/img/gallery/g-commercial-8.jpg", cap: "Studio lookbook, a rose shirt dress, pillbox hat and tan leather" }
+          - { src: "assets/img/gallery/spring-awakening-swim-and-stripes.jpg", cap: "Spring Awakening, swim and stripes" }
+          - { src: "assets/img/gallery/spring-awakening-storefront.jpg", cap: "Spring Awakening, Walmart Fashion Statement Windows, Bentonville" }
+          - { src: "assets/img/gallery/spring-awakening-pink-sunglasses.jpg", cap: "Spring Awakening, painted panels behind denim" }
+          - { src: "assets/img/gallery/spring-awakening-violet-dress.jpg", cap: "Spring Awakening, violet and pink" }
+          - { src: "assets/img/gallery/spring-awakening-accessories.jpg", cap: "Spring Awakening, accessories on iridescent plinths" }
+          - { src: "assets/img/gallery/spring-awakening-denim-and-floral.jpg", cap: "Spring Awakening, embroidered chambray" }
