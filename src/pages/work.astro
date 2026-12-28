@@ -80,7 +80,7 @@ const jsonLd = {
           <div>
             <div class="case__kicker"><span class="case__idx">{pad(i + 1)}</span><span class="case__tag">{c.tag}</span></div>
             <h2>{c.title}</h2>
-            {c.detail && <p class="case__detail">{c.detail}</p>}
+            {c.detail && <p class="case__detail">{c.detail.split(' · ').map((part, n, all) => <Fragment><span>{part}{n < all.length - 1 && ' ·'}</span>{' '}</Fragment>)}</p>}
             <dl class="case__meta">
               {c.meta.map((m) => (
                 <div><dt>{m.dt}</dt><dd set:html={m.dd}></dd></div>
