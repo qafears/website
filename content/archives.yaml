@@ -28,6 +28,9 @@ sections:
           - src: "assets/img/gallery/garcelle-beauvais-printed-ball-gown.jpg"
             alt: "Actress Garcelle Beauvais in a sculptural printed ball gown, styled by Quentin Fears"
             cap: "Garcelle Beauvais"
+          - src: "assets/img/gallery/garcelle-beauvais-green-fur-jacket.jpg"
+            alt: "Actress Garcelle Beauvais in an olive green shaggy fur jacket, black leather trousers, and patterned ankle boots, seated in a rattan chair, styled by Quentin Fears"
+            cap: "Garcelle Beauvais"
       - slug: "norman-reedus"
         title: "Norman Reedus"
         images:
