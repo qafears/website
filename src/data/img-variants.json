@@ -911,11 +911,12 @@
     ]
   },
   "assets/img/popup-main-floor.jpg": {
-    "height": 360,
-    "width": 540,
+    "height": 720,
+    "width": 1080,
     "widths": [
       400,
-      540
+      800,
+      1080
     ]
   },
   "assets/img/popup-plaid-and-denim.jpg": {

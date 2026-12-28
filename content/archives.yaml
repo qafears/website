@@ -270,6 +270,9 @@ sections:
           - src: "assets/img/gallery/g-commercial-7.jpg"
             alt: "Speedo campaign: two children in printed life vests jumping into a pool"
             cap: "Speedo campaign, family"
+          - src: "assets/img/gallery/g-commercial-6.jpg"
+            alt: "Speedo campaign: two athletes in red and black racing suits in studio"
+            cap: "Speedo campaign, red and black racing suits in studio"
       - slug: "evening-wear"
         title: "Azazie campaign"
         images:
