@@ -279,7 +279,7 @@ button { font: inherit; cursor: pointer; }
   .proof__item + .proof__item { border-top: 1px solid var(--line); }
 }
 .proof__num { font-family: var(--serif); font-size: 1.1rem; color: var(--accent); margin-bottom: 0.9rem; }
-.proof__item h2 { font-family: var(--serif); font-size: clamp(1.3rem, 2vw, 1.7rem); margin-bottom: 0.6rem; }
+.proof__item h2, .proof__item h3 { font-family: var(--serif); font-size: clamp(1.3rem, 2vw, 1.7rem); margin-bottom: 0.6rem; }
 .proof__item p { color: var(--ink-soft); font-size: 0.98rem; margin: 0; }
 
 /* At scale: large figure, small detail */
@@ -418,6 +418,7 @@ button { font: inherit; cursor: pointer; }
 /* Media cards: thumbnail on top, text below (used on Speak) */
 .media-card { padding: 0; overflow: hidden; display: block; }
 .media-card__thumb { aspect-ratio: 16 / 9; border: 0; }
+.media-card__thumb--portrait img { object-position: 50% 8%; } /* 4:5 photo in the 16:9 frame: keep heads in */
 .media-card__thumb img { transition: transform 0.5s var(--ease); }
 .media-card:hover .media-card__thumb img { transform: scale(1.05); }
 .media-card .fcard__tag { margin: 1.3rem 1.5rem 0.5rem; }

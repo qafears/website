@@ -144,7 +144,8 @@ const jsonLd = {
 
       <div class="grid cols-3">
         {home.selectedWork.cards.map((c) => (
-          <a class="fcard reveal" href={c.href} style="text-decoration:none">
+          <a class={c.thumbSrc ? 'fcard media-card reveal' : 'fcard reveal'} href={c.href} style="text-decoration:none">
+            {c.thumbSrc && <figure class="ph media-card__thumb media-card__thumb--portrait"><Picture src={c.thumbSrc} alt={c.thumbAlt} loading="lazy" sizes="(min-width: 760px) 30vw, 92vw" onerror="this.remove()" /></figure>}
             <span class="fcard__tag">{c.tag}</span>
             <h3>{c.title}</h3>
             <p>{c.body}</p>

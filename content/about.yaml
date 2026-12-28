@@ -41,6 +41,15 @@ arc:
     - year: "Now"
       title: "Enterprise fashion leadership"
       body: "I lead visual merchandising and styling at Walmart: creative direction at national retail scale."
+lead:
+  heading: "How I lead."
+  items:
+    - title: "Story first."
+      body: "Before anyone pulls a look, the team knows what we're saying and who we're saying it to."
+    - title: "Direction with respect for the work."
+      body: "I've done the sourcing, fitting and producing, so I know what I'm asking for."
+    - title: "Share the credit."
+      body: "Great work has many hands on it, and I name them."
 cta:
   heading: "Work with me."
   body: "Creative direction, visual strategy, speaking, hosting, or personal styling."
