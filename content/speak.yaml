@@ -70,6 +70,12 @@ media:
   heading: "This isn't a claim. The footage exists."
   intro: "I host <em>The Journey</em> on Sheen Talk Live: long-form conversations with people who shape culture. I've also delivered fashion segments for national television. A sample:"
   episodes:
+    - href: "https://www.youtube.com/watch?v=KXN9RtpbyQA"
+      thumbSrc: "assets/img/media-wway.jpg"
+      thumbAlt: "Quentin Fears in an orange jacket and patterned sweater, being interviewed on The Carolina Beat inside a Walmart store"
+      tag: "WWAY · The Carolina Beat"
+      title: "Walmart fashion, on location"
+      body: "An on-camera interview with host Katie Sasser at the new Calabash, North Carolina, Walmart. November 2026."
     - href: "https://www.youtube.com/watch?v=WR8hbFuHeqg"
       thumbSrc: "assets/img/media-larry.jpg"
       thumbAlt: "Sheen Talk Live title card: hairstylist Larry Sims in a wide-brim hat, with host Quentin Fears in a small round inset"
