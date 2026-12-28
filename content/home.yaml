@@ -36,6 +36,17 @@ proof:
   - num: "03"
     title: "I've done the work"
     body: "I've dressed red carpets, directed editorials, and shot campaigns. I know what it takes to get the perfect shot."
+scale:
+  heading: "Creative work, at scale."
+  items:
+    - figure: "15 years"
+      detail: "in fashion, from editorial to enterprise"
+    - figure: "4 brands, 1 story"
+      detail: "at Walmart's September 2026 NYC pop-up"
+    - figure: "10,000+"
+      detail: "creative assets organized and governed at Speedo"
+    - figure: "TIME, NBC, Glamour"
+      detail: "as a fashion voice, on the page and on camera"
 belief:
   eyebrow: "The idea"
   quote: "What you wear changes how people <span class=\"accent\">read</span> you before you speak. Style is how you tell them who you're becoming."

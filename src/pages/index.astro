@@ -105,6 +105,23 @@ const jsonLd = {
     </div>
   </section>
 
+  <!-- ============ AT SCALE ============ -->
+  <section class="section--tight scale">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>{home.scale.heading}</h2>
+      </div>
+      <ul class="scale__grid">
+        {home.scale.items.map((i) => (
+          <li class="scale__item reveal">
+            <span class="scale__figure">{i.figure}</span>{' '}
+            <span class="scale__detail">{i.detail}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
   <!-- ============ THE IDEA ============ -->
   <section class="section belief">
     <div class="wrap reveal">
