@@ -188,7 +188,7 @@
       var it = items[i];
       if (!it) return;
       imgEl.src = it.src;
-      imgEl.alt = it.cap || "";
+      imgEl.alt = it.alt || it.cap || "";
       capEl.textContent = it.cap || "";
       countEl.textContent = (i + 1) + " / " + items.length;
     }
@@ -208,7 +208,7 @@
         b.type = "button";
         b.className = "lb__shoot";
         b.innerHTML = '<img alt="" loading="lazy"><span class="lb__shoot-name"></span><span class="lb__shoot-count"></span>';
-        b.querySelector("img").src = sh.images[0].src;
+        b.querySelector("img").src = sh.images[0].thumb || sh.images[0].src;
         b.querySelector(".lb__shoot-name").textContent = sh.title || "Shoot " + (idx + 1);
         b.querySelector(".lb__shoot-count").textContent = n + (n === 1 ? " photo" : " photos");
         b.addEventListener("click", function () { showShoot(key, idx, 0); });
@@ -276,6 +276,32 @@
       else if (e.key === "ArrowLeft" && items.length > 1) step(-1);
     });
   }
+
+  /* ---- Fresh copy ----
+     The host lets browsers reuse a saved page for 10 minutes and that header
+     cannot be changed. So when this page came from the browser's saved copy, ask
+     the server for the current one (a tiny 304 if nothing changed, and the saved
+     copy is updated either way) and reload once if a newer build is live, unless
+     the visitor has already started using the page. */
+  (function () {
+    var meta = document.querySelector('meta[name="build"]');
+    var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    if (!meta || !window.fetch || (nav && nav.transferSize > 0)) return;
+    var used = false;
+    ["pointerdown", "keydown", "input", "wheel", "touchstart"].forEach(function (ev) {
+      addEventListener(ev, function () { used = true; }, { once: true, passive: true });
+    });
+    fetch(location.href.split("#")[0], { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.text() : ""; })
+      .then(function (t) {
+        var m = t.match(/<meta name="build" content="([^"]+)"/);
+        if (!m || m[1] === meta.content || used) return;
+        if (sessionStorage.getItem("qf-build") === m[1]) return; /* never loop */
+        sessionStorage.setItem("qf-build", m[1]);
+        location.reload();
+      })
+      .catch(function () {});
+  })();
 
   /* ---- Footer year ---- */
   var y = document.querySelector("[data-year]");

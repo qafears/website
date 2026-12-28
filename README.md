@@ -120,7 +120,7 @@ builds and publishes `dist/` on every push to `main`. The public site is
 - [x] **Flip indexing on at launch.** The password gate has been removed and every page
       ships `robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - [ ] Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools after launch.
-- [ ] Optional: replace the generated `assets/img/og-cover.jpg` share card and the JSON-LD
+- [ ] Optional: replace the `assets/img/og-portrait.jpg` share card and the JSON-LD
       `Person.image` with a real photo of Quentin once the leader-mode portrait exists.
 
 ## SEO
@@ -133,7 +133,7 @@ Technical SEO is built in and self-contained (no external calls):
 - **Structured data:** JSON-LD on every page — a shared `Person` entity (`#person`) plus
   `WebSite`, `ProfilePage` (about), `ContactPage` (contact), `CollectionPage` (work), and
   `BreadcrumbList` on subpages.
-- **Social share card:** `assets/img/og-cover.jpg` (1200×630), generated from the brand palette.
+- **Social share card:** `assets/img/og-portrait.jpg` (1200×630), his portrait beside his name.
 - **Icons:** `favicon.svg` (scalable), `favicon.ico`, `apple-touch-icon.png`, and PWA icons via
   `site.webmanifest`.
 - **Crawl:** `robots.txt` points at `sitemap.xml`, which lists all six pages.

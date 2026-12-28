@@ -1,6 +1,6 @@
 seo:
   title: "Work | Quentin Fears | Fashion direction case studies"
-  description: "Selected work by Quentin Fears: enterprise visual merchandising, cultural commentary, editorial art direction, and celebrity styling, told as case studies."
+  description: "Case studies by Quentin Fears: a New York fashion pop-up, a creators summit, spring windows, TIME commentary, editorial, and celebrity styling."
   ogTitle: "Work | Quentin Fears"
   ogDescription: "Case studies in fashion direction, visual strategy, and styling."
   ogType: "website"
@@ -81,7 +81,7 @@ cases:
     title: "The office dress code, after it broke"
     image:
       src: "assets/img/work-time.jpg"
-      alt: "TIME feature on office dressing"
+      alt: "A model mid-kick in a yellow patent moto jacket, red patent mini skirt, and purple thigh-high boots"
       tag: "Point of view"
       label: "TIME: new rules for office dressing"
     gallery: ""
@@ -103,7 +103,7 @@ cases:
     title: "Styling as a mini-play"
     image:
       src: "assets/img/work-editorial.jpg"
-      alt: "Editorial art direction"
+      alt: "Industry Magazine editorial: a model in a fringed tweed jacket and skirt and a pink beret, holding a cue at a pool table"
       tag: "Editorial"
       label: "Editorial art direction: Glitter & Ladygunn"
     gallery: "editorial"
@@ -125,7 +125,7 @@ cases:
     title: "The look that gets photographed"
     image:
       src: "assets/img/work-celebrity.jpg"
-      alt: "Celebrity and red carpet styling"
+      alt: "Amy Weber seated by stone steps in a pink feather-sleeved dress, holding a small pink handbag"
       tag: "Celebrity"
       label: "Cover & red-carpet styling"
     gallery: "celebrity-women"
@@ -152,7 +152,7 @@ video:
   items:
     - poster:
         src: "assets/img/work-popup-shop.jpg"
-        alt: "Quentin Fears styling a New York City pop-up shop"
+        alt: "Quentin Fears adjusting a pink shirt on a mannequin in a New York City pop-up shop window"
         tag: "Video"
         label: "YouTube Short"
       caption: "Styling a New York City pop-up shop for Walmart. Brandon Maxwell gives the team a shout-out."

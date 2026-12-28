@@ -95,7 +95,7 @@ def check_page(name: str, pages: dict[str, str]) -> None:
             continue
 
         path_part, _, frag = ref.partition("#")
-        path_part = path_part.lstrip("./")
+        path_part = path_part.partition("?")[0].lstrip("./")  # drop ?v= cache tags
         if not path_part:
             continue
 

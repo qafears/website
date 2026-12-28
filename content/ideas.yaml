@@ -1,6 +1,6 @@
 seo:
   title: "Ideas | Quentin Fears | Style, identity & perception"
-  description: "Quentin Fears on style as strategy: how clothing shapes identity, perception, and possibility, with his TIME commentary and closet-cleanse thesis."
+  description: "Quentin Fears on how what you wear changes the way people read you, with his TIME commentary, magazine interviews, style notes, and short videos."
   ogTitle: "Ideas | Quentin Fears"
   ogDescription: "Style as strategy: identity, perception, and possibility."
   ogType: "website"
@@ -86,7 +86,7 @@ reels:
   items:
     - poster:
         src: "assets/img/reel-possibilities.jpg"
-        alt: "Quentin Fears reel: style is about possibilities"
+        alt: "Quentin Fears in a black and cream palm-print shirt and dark cap, in a reel about style and possibilities"
         tag: "Reel"
         label: "Instagram reel"
       caption: "Style isn't about outfits. It's about possibilities. Every piece has more than one life."
@@ -94,7 +94,7 @@ reels:
       videoSrc: "assets/video/reel-possibilities.mp4"
     - poster:
         src: "assets/img/reel-character.jpg"
-        alt: "Quentin Fears reel: character development, not outfit changes"
+        alt: "Quentin Fears on a New York street in a blue jersey, white shorts, and sunglasses, in a reel about character development"
         tag: "Reel"
         label: "Instagram reel"
       caption: "Not outfit changes. Character development. Same person, different edit."
@@ -102,7 +102,7 @@ reels:
       videoSrc: "assets/video/reel-character.mp4"
     - poster:
         src: "assets/img/reel-closet.jpg"
-        alt: "Quentin Fears reel: a closet cleanse can be a soul cleanse"
+        alt: "Quentin Fears in a red knit tank and gold chain, with the words Your closet is giving you anxiety on screen"
         tag: "Reel"
         label: "Instagram reel"
       caption: "Sometimes making room in your closet is the first step to making room in your life."
@@ -110,7 +110,7 @@ reels:
       videoSrc: ""
     - poster:
         src: "assets/img/reel-colorblock.jpg"
-        alt: "Quentin Fears reel: color blocking made easy, pro stylist secrets"
+        alt: "Quentin Fears in black glasses, a red shirt, and a blue jacket, in a reel about color blocking"
         tag: "Reel"
         label: "YouTube Short"
       caption: "Color blocking, made easy. A few pro rules for wearing bold color with intent."

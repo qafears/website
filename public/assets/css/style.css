@@ -373,10 +373,7 @@ button { font: inherit; cursor: pointer; }
 }
 /* The frames behind each tile. Present in the markup for image search, never
    painted: the lightbox is what shows them. */
-.archive-frames {
-  position: absolute; width: 1px; height: 1px; overflow: hidden;
-  clip-path: inset(50%); white-space: nowrap;
-}
+.archive-frames { display: none; } /* no box, so lazy frames never download */
 
 .arch-clients {
   margin-top: 3.5rem; border-top: 1px solid var(--line); padding-top: 1.75rem;

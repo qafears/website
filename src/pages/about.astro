@@ -22,7 +22,7 @@ const jsonLd = {
       mainEntity: { '@id': `${O}/#person` },
       inLanguage: 'en',
     },
-    personMinimal({ sameAs: [s.instagram, s.linkedin] }),
+    personMinimal(),
     breadcrumb([
       { name: 'Home', item: `${O}/` },
       { name: 'About', item: `${O}/about` },

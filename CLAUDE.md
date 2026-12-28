@@ -99,6 +99,10 @@ This depends on two things staying set up (see [docs/hosted-admin.md](docs/hoste
   offline and CSP-safe. Pages stay legible with JavaScript disabled, and they
   render fine even when the GA request is blocked. Everything in `public/` ships
   verbatim into `dist/`.
+- **Updates show right away.** GitHub Pages caches everything for 10 minutes and its
+  headers cannot be changed, so CSS, JS, and photo variants get a content-hash `?v=` from
+  `versioned()` in [src/lib/assets.ts](src/lib/assets.ts), and `main.js` ("Fresh copy")
+  swaps a browser-saved page for the live build. Reference new shared files the same way.
 - **Keep links relative.** Every internal link and asset reference is relative
   (`work`, `assets/css/style.css`, `favicon.svg`) so the site works under both
   the GitHub Pages subpath and the apex domain. `base` stays `/`; do not switch to
@@ -211,8 +215,8 @@ for portfolio material, so it is the first place new work should land.
 - **Every photo is still a real `<img>` on the page**, which is the invariant that
   lets image search see the whole portfolio rather than only the thumbnails. The
   frames behind a tile are emitted into a visually-hidden `.archive-frames` block
-  per section: same markup and alt text, hidden and lazy so the grid never fetches
-  them. Do not "tidy" that block away, and do not replace it with JSON.
+  per section: same markup and alt text, `display: none` and lazy so the grid never
+  fetches them (visually clipping them instead makes browsers download them). Do not "tidy" that block away, and do not replace it with JSON.
 - **A section with no shoots is skipped**, so an area of work can be defined in the
   YAML before its images exist without shipping an empty grid.
 - **The lightbox is reused unchanged.** Each section is emitted as a category in
@@ -267,7 +271,10 @@ consistent. Editable per page: `seo.title`, `seo.description`, `seo.ogTitle`,
   `@id` `https://quentinfears.com/#person` (`WebSite` + `Person` + `WebPage` on home;
   `ProfilePage`, `ContactPage`, `CollectionPage`, or `WebPage`, plus a `BreadcrumbList`,
   on the others).
-- **Assets & crawl:** `public/assets/img/og-cover.jpg` (1200×630), favicons / PWA
+- **Search descriptions:** unique per page, under 155 characters, and only what that
+  page actually shows. Every page carries the full Person node (`personMinimal()`).
+- **Assets & crawl:** `public/assets/img/og-portrait.jpg` (1200×630, the share card with
+  Quentin's portrait; give it a new filename if it changes, since apps cache it by URL), favicons / PWA
   icons via `public/site.webmanifest`, and `public/robots.txt` →
   [src/pages/sitemap.xml.ts](src/pages/sitemap.xml.ts).
 

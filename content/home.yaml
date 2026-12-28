@@ -1,7 +1,7 @@
 seo:
-  title: "Quentin Fears | Fashion Creative Leader & Visual Strategist"
-  description: "Quentin Fears is a fashion creative leader, visual strategist, speaker, and host, helping brands and people communicate who they are through style."
-  ogTitle: "Quentin Fears | Fashion Creative Leader & Visual Strategist"
+  title: "Quentin Fears | Fashion Stylist & Corporate Fashion Leader"
+  description: "Quentin Fears is a corporate fashion leader with a stylist's eye, spanning celebrity styling, editorial art direction, and visual merchandising."
+  ogTitle: "Quentin Fears | Fashion Stylist & Corporate Fashion Leader"
   ogDescription: "Helping brands and people communicate who they are, and who they're becoming, through style."
   ogType: "website"
 hero:
@@ -23,7 +23,7 @@ hero:
       solid: false
   image:
     src: "assets/img/hero-portrait.jpg"
-    alt: "Quentin Fears"
+    alt: "Quentin Fears smiling in round black glasses and a cream knit polo with a navy collar and stripes"
     tag: "Portrait"
     label: "Quentin Fears studio portrait"
 proof:
@@ -80,7 +80,7 @@ speakTeaser:
   linkHref: "speak"
   image:
     src: "assets/img/speak-still.jpg"
-    alt: "Quentin Fears on camera"
+    alt: "Sheen Talk Live title card: guest Larry Sims in a wide-brim hat, with host Quentin Fears in a small round inset"
     tag: "Reel"
     label: "Speaking & on-camera reel"
 testimonials:

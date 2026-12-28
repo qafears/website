@@ -23,7 +23,7 @@ reel:
   ariaLabel: "Play: Quentin Fears hosting on Sheen Talk Live"
   image:
     src: "assets/img/speak-reel.jpg"
-    alt: "Quentin Fears hosting on Sheen Talk Live"
+    alt: "Sheen Talk Live title card: guest Angela Robinson, with host Quentin Fears in a small round inset"
     tag: "Sheen Talk Live"
     label: "Quentin Fears hosting"
   caption: "Hosting <em>The Journey</em> on Sheen Talk Live. Full episodes below."
@@ -32,7 +32,7 @@ tv:
   ariaLabel: "Play: Quentin Fears presenting fashion trends on California Live"
   image:
     src: "assets/img/media-cali.jpg"
-    alt: "Quentin Fears presenting fashion trends on California Live"
+    alt: "Quentin Fears seated beside a host on the California Live set, talking through fashion trends"
     tag: "California Live"
     label: "NBC fashion segment"
   caption: "A trend segment for NBC's <em>California Live</em>: style that works at any age. Press play to watch."
@@ -72,13 +72,13 @@ media:
   episodes:
     - href: "https://www.youtube.com/watch?v=WR8hbFuHeqg"
       thumbSrc: "assets/img/media-larry.jpg"
-      thumbAlt: "Quentin Fears interviews Larry Sims"
+      thumbAlt: "Sheen Talk Live title card: hairstylist Larry Sims in a wide-brim hat, with host Quentin Fears in a small round inset"
       tag: "Sheen Talk Live"
       title: "Larry Sims"
       body: "Celebrity hairstylist, on craft and career."
     - href: "https://www.youtube.com/watch?v=AxFFn_2NdVI&t=49s"
       thumbSrc: "assets/img/media-bnc.jpg"
-      thumbAlt: "Quentin Fears on Black News Channel sharing holiday shopping tips highlighting Black designers"
+      thumbAlt: "Quentin Fears in a split screen with a Black News Channel anchor during a Cyber Monday shopping segment"
       tag: "Black News Channel"
       title: "Holiday shopping, Black designers"
       body: "Cyber Monday and Black Friday tips with BNC's Marcel Clarke, spotlighting Black designers."

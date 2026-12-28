@@ -26,6 +26,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Cta from '../components/Cta.astro';
 import Picture from '../components/Picture.astro';
 import { reader, SITE_ORIGIN } from '../lib/content';
+import { thumbSrc } from '../lib/assets';
+import variants from '../data/img-variants.json';
 import { personMinimal, breadcrumb, headSafe } from '../lib/jsonld';
 
 const archives = await reader.singletons.archives.readOrThrow();
@@ -34,6 +36,13 @@ const O = SITE_ORIGIN;
 const filled = archives.sections
   .map((s) => ({ ...s, shoots: s.shoots.filter((sh) => sh.images.length > 0) }))
   .filter((s) => s.shoots.length > 0);
+
+// Phones show two 3:4 tiles per row (46vw each). A wider photo is cropped to
+// fill its tile, so it needs proportionally more pixels to stay sharp.
+const phoneWidth = (src: string) => {
+  const v = (variants as Record<string, { width: number; height: number }>)[src];
+  return v ? Math.min(92, Math.ceil(46 * Math.max(1, v.width / v.height / 0.75))) : 92;
+};
 
 const plural = (n: number) => `${n} photo${n === 1 ? '' : 's'}`;
 
@@ -53,7 +62,7 @@ const galleryJson = JSON.stringify(
         shoots: s.shoots.map((sh) => ({
           slug: sh.slug,
           title: sh.title,
-          images: sh.images.map((im) => ({ src: im.src, cap: im.cap })),
+          images: sh.images.map((im) => ({ src: im.src, cap: im.cap, alt: im.alt, thumb: thumbSrc(im.src) })),
         })),
       },
     ])
@@ -128,7 +137,7 @@ const jsonLd = {
                   src={sh.images[0].src}
                   alt={sh.images[0].alt}
                   loading="lazy"
-                  sizes="(min-width: 1000px) 30vw, (min-width: 680px) 46vw, 92vw"
+                  sizes={`(min-width: 1000px) 30vw, (min-width: 680px) 46vw, ${phoneWidth(sh.images[0].src)}vw`}
                 />
                 <button
                   type="button"

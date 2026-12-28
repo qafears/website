@@ -26,7 +26,7 @@ CONTENT = os.path.join(ROOT, "content")
 BUDGET_KB = {"avif": 180, "webp": 250, "jpg": 380, "jpeg": 380, "png": 64}
 
 # Social card + PWA icons are not part of the responsive-photo pipeline.
-EXEMPT_FROM_VARIANTS = {"og-cover.jpg", "icon-192.png", "icon-512.png"}
+EXEMPT_FROM_VARIANTS = {"og-cover.jpg", "og-portrait.jpg", "icon-192.png", "icon-512.png"}
 
 
 def referenced_photos():

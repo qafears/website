@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Cta from '../components/Cta.astro';
 import Picture from '../components/Picture.astro';
 import { reader, SITE_ORIGIN } from '../lib/content';
+import { thumbSrc } from '../lib/assets';
 import { personMinimal, breadcrumb } from '../lib/jsonld';
 
 const work = await reader.singletons.work.readOrThrow();
@@ -20,7 +21,7 @@ const galleryData = Object.fromEntries(
       shoots: set.shoots.map((sh) => ({
         slug: sh.slug,
         title: sh.title,
-        images: sh.images.map((im) => ({ src: im.src, cap: im.cap })),
+        images: sh.images.map((im) => ({ src: im.src, cap: im.cap, thumb: thumbSrc(im.src) })),
       })),
     },
   ])

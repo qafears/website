@@ -9,6 +9,7 @@
  * never breaks.
  */
 import variants from '../data/img-variants.json';
+import { versioned } from '../lib/assets';
 
 interface Variant {
   width: number;
@@ -39,7 +40,7 @@ const {
 const info = (variants as Record<string, Variant>)[src];
 const base = src.replace(/^assets\/img\//, '').replace(/\.jpg$/i, '');
 const srcset = (ext: string) =>
-  info.widths.map((w) => `assets/img/${base}-${w}.${ext} ${w}w`).join(', ');
+  info.widths.map((w) => `${versioned(`assets/img/${base}-${w}.${ext}`)} ${w}w`).join(', ');
 
 const imgAttrs: Record<string, unknown> = { src, alt, loading, decoding: 'async' };
 if (info) {
