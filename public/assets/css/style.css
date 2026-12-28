@@ -282,6 +282,16 @@ button { font: inherit; cursor: pointer; }
 .proof__item h2 { font-family: var(--serif); font-size: clamp(1.3rem, 2vw, 1.7rem); margin-bottom: 0.6rem; }
 .proof__item p { color: var(--ink-soft); font-size: 0.98rem; margin: 0; }
 
+/* At scale: large figure, small detail */
+.scale { border-bottom: 1px solid var(--line); }
+.scale .sec-head { margin-bottom: clamp(1.75rem, 4vw, 3rem); }
+.scale .sec-head h2 { margin-bottom: 0; }
+.scale__grid { list-style: none; margin: 0; padding: 0; display: grid; column-gap: clamp(2rem, 5vw, 4rem); }
+@media (min-width: 760px) { .scale__grid { grid-template-columns: repeat(2, 1fr); } }
+.scale__item { border-top: 1px solid var(--line); padding-block: clamp(1.5rem, 3vw, 2.25rem); }
+.scale__figure { display: block; font-family: var(--serif); font-size: clamp(2.1rem, 4.4vw, 3.2rem); line-height: 1.08; letter-spacing: -0.01em; margin-bottom: 0.6rem; }
+.scale__detail { display: block; color: var(--ink-soft); font-size: 0.98rem; }
+
 /* ============================================================
    Section headings
    ============================================================ */

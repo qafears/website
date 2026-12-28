@@ -247,6 +247,19 @@ export default config({
           }),
           { label: 'Proof points', itemLabel: (p) => p.fields.title.value }
         ),
+        scale: fields.object(
+          {
+            heading: fields.text({ label: 'Heading' }),
+            items: fields.array(
+              fields.object({
+                figure: fields.text({ label: 'Large text' }),
+                detail: fields.text({ label: 'Small text' }),
+              }),
+              { label: 'Items', itemLabel: (p) => p.fields.figure.value }
+            ),
+          },
+          { label: 'At scale' }
+        ),
         belief: fields.object(
           {
             eyebrow: fields.text({ label: 'Eyebrow' }),
