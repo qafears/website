@@ -26,7 +26,7 @@ export function personMinimal(extra: Record<string, unknown> = {}) {
     '@id': PERSON_ID,
     name: 'Quentin Fears',
     url: `${O}/`,
-    jobTitle: ['Fashion Stylist', 'Corporate Fashion Leader'],
+    jobTitle: 'Corporate Fashion Leader',
     image: `${O}/assets/img/hero-portrait.jpg`,
     sameAs: [settings.linkedin, settings.instagram],
     ...extra,

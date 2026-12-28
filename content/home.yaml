@@ -1,13 +1,18 @@
 seo:
-  title: "Quentin Fears | Fashion Stylist & Corporate Fashion Leader"
+  title: "Quentin Fears | Creative Strategy, Fashion & Brand Experience"
   description: "Quentin Fears is a corporate fashion leader with a stylist's eye, spanning celebrity styling, editorial art direction, and visual merchandising."
-  ogTitle: "Quentin Fears | Fashion Stylist & Corporate Fashion Leader"
+  ogTitle: "Quentin Fears | Creative Strategy, Fashion & Brand Experience"
   ogDescription: "Helping brands and people communicate who they are, and who they're becoming, through style."
   ogType: "website"
 hero:
   eyebrow: "Style, read the way you intend"
   role: "Fashion creative leader, visual strategist, speaker & host."
-  philosophy: "I'm a corporate fashion leader with a stylist's eye. I've dressed celebrities, art directed editorials and styled campaigns. Today I lead visual merchandising and styling at Walmart. It's all one body of work, and this is the proof."
+  philosophy: |-
+    I'm a corporate fashion leader with a stylist's eye and a strategist's mindset. My work spans creative direction, editorial storytelling, experiential retail and enterprise styling.
+
+    Today, I develop visual merchandising and styling strategies at Walmart that connect creative vision with consumer engagement, brand perception and commercial objectives.
+
+    From the editorial set to the enterprise, my work is rooted in one belief: style is a strategy.
   buttons:
     - label: "See the work"
       href: "work"
@@ -28,13 +33,13 @@ hero:
     label: "Quentin Fears studio portrait"
 proof:
   - num: "01"
-    title: "I lead at scale"
+    title: "I lead at scale."
     body: "I direct visual merchandising and styling in enterprise fashion at Walmart."
   - num: "02"
-    title: "I'm the one they quote"
+    title: "I shape the conversation."
     body: "When TIME needed someone to explain how dress changes the way you're read at work, they called me."
   - num: "03"
-    title: "I've done the work"
+    title: "I turn vision into impact."
     body: "I've dressed red carpets, directed editorials, and shot campaigns. I know what it takes to get the perfect shot."
 scale:
   heading: "Creative work, at scale."

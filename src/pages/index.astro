@@ -66,7 +66,7 @@ const jsonLd = {
         <p class="eyebrow hero__eyebrow">{home.hero.eyebrow}</p>
         <h1>Quentin<br>Fears</h1>
         <p class="hero__role">{home.hero.role}</p>
-        <p class="hero__philo">{home.hero.philosophy}</p>
+        {home.hero.philosophy.trim().split(/\n\s*\n/).map((p) => <p class="hero__philo">{p}</p>)}
         <div class="btn-row">
           {home.hero.buttons.map((b) => (
             <a
