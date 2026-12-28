@@ -208,12 +208,6 @@ export default config({
         instagram: fields.url({ label: 'Instagram URL' }),
         instagramHandle: fields.text({ label: 'Instagram handle', description: 'e.g. @mrqfears' }),
         linkedin: fields.url({ label: 'LinkedIn URL' }),
-        resume: fields.file({
-          label: 'Resume (PDF)',
-          description: 'Opens from the footer and the About page. No file = no links.',
-          directory: 'public/assets/files',
-          publicPath: 'assets/files',
-        }),
         footerBlurb: fields.text({ label: 'Footer blurb', multiline: true }),
         tagline: fields.text({ label: 'Footer tagline' }),
         copyrightName: fields.text({ label: 'Copyright name' }),

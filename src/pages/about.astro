@@ -54,10 +54,7 @@ const jsonLd = {
       <figure class="ph ph--tall reveal" data-tag={about.portrait.tag} data-label={about.portrait.label}>
         <Picture src={about.portrait.src} alt={about.portrait.alt} loading="lazy" sizes="(min-width: 900px) 40vw, 92vw" onerror="this.remove()" />
       </figure>
-      <div class="reveal">
-        <div class="prose" set:html={about.prose}></div>
-        {s.resume && <p style="margin-top:2rem"><a class="btn" href={s.resume} target="_blank" rel="noopener">View my resume <span class="btn__arrow">&rarr;</span></a></p>}
-      </div>
+      <div class="prose reveal" set:html={about.prose}></div>
     </div>
   </section>
 
@@ -78,6 +75,7 @@ const jsonLd = {
           </div>
         ))}
       </div>
+      <p class="reveal" style="margin-top:2.5rem"><a class="btn" href={s.linkedin} target="_blank" rel="noopener">Connect on LinkedIn <span class="btn__arrow">&rarr;</span></a></p>
     </div>
   </section>
 
