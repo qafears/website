@@ -209,7 +209,7 @@ for portfolio material, so it is the first place new work should land.
 
 - **One tile per shoot, not per photo.** The shoot's first image is its thumbnail;
   clicking it opens that shoot in the lightbox with prev/next scoped to it. So
-  Garcelle Beauvais is one tile that opens four frames, rather than four tiles
+  Garcelle Beauvais is one tile that opens five frames, rather than five tiles
   competing in the grid. Group Celebrity shoots by who is in the picture, and
   Editorial/Commercial by the shoot itself.
 - **Every photo is still a real `<img>` on the page**, which is the invariant that
