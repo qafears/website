@@ -335,6 +335,7 @@ export default config({
           fields.object({
             tag: fields.text({ label: 'Kicker tag' }),
             title: fields.text({ label: 'Title' }),
+            detail: fields.text({ label: 'Detail line (optional)', description: 'e.g. project, place, and dates. Blank = no line.' }),
             image: photo('Case photo'),
             gallery: fields.text({ label: 'Gallery category to open', description: 'A galleries category key, or blank for no button' }),
             meta: fields.array(

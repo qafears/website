@@ -9,6 +9,27 @@ hero:
   heading: "Selected work"
   intro: "Not galleries. Cases. For each one: the problem I walked into, the story we had to tell, the calls I made, and what came out the other side. The pictures are proof. The thinking is the point."
 cases:
+  - tag: "Enterprise · Retail experience"
+    title: "Four brands, one book"
+    detail: "Walmart Fashion Pop-Up · 1 Bond Street, NYC · September 10–20, 2026"
+    image:
+      src: "assets/img/work-four-brands.jpg"
+      alt: "Quentin Fears styling a mannequin in a pink shirt and olive trousers in the window of Walmart's New York City pop-up"
+      tag: "Pop-up"
+      label: "Walmart Fashion Pop-Up, NYC"
+    gallery: ""
+    meta:
+      - dt: "The problem"
+        dd: "New York City has no Walmart store. For many visitors, this would be their first time seeing its fashion in person."
+      - dt: "The story"
+        dd: "Free Assembly, Scoop, Avia and Scenario each have their own voice. They needed to feel like chapters of the same book."
+      - dt: "What I did"
+        dd: "Working with the styling and visual merchandising team, I styled looks across all four brands, using bold color and layered texture to connect them."
+      - dt: "The result"
+        dd: "Four distinct brands, presented as one fashion point of view."
+    footerKind: "link"
+    footerText: "Behind the Seams"
+    footerHref: "behind-the-seams"
   - tag: "Enterprise · Visual strategy"
     title: "Making an everyday brand feel intentional"
     image:
